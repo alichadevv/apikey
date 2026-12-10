@@ -1,0 +1,13 @@
+{
+  "name": "license-telegram-bot",
+  "version": "1.0.0",
+  "description": "Backend lisensi dan bot Telegram untuk pembuatan license key",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
