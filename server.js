@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json());
 
 const BOT_TOKEN = "9253693849:AAGtovLpFCz0yI06CNcMBR76PNchlG2r9Zg";
-const ADMIN_IDS = new Set([9032150983]); // Ganti dengan Telegram user ID admin
+const ADMIN_IDS = new Set('9032150983'); // Ganti dengan Telegram user ID admin
 const bot = new TelegramBot(BOT_TOKEN, { polling: true });
 
 // Penyimpanan contoh di memori (gunakan database seperti PostgreSQL/SQLite/Redis di produksi)
