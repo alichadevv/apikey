@@ -80,7 +80,7 @@ bot.onText(/\/genkey(?:\s+(\d+))?/, (msg, match) => {
 });
 
 // Endpoint API Lisensi untuk Aplikasi Android
-app.post("/api/v1/license", (req, res) => {
+app.get("/api/v1/license", (req, res) => {
   const { action, key, deviceId } = req.body || {};
   const cleanKey = (key || "").trim();
   const record = keysDb.get(cleanKey);
